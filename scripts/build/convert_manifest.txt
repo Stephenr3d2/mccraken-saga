@@ -1,0 +1,7 @@
+D:\Clever  Baaron\story-forge\scripts\build\00-00-copyright.html|D:\Clever  Baaron\story-forge\book1-revised\00 00-00-copyright.docx
+D:\Clever  Baaron\story-forge\scripts\build\00-01-contents.html|D:\Clever  Baaron\story-forge\book1-revised\00 Contents.docx
+D:\Clever  Baaron\story-forge\scripts\build\04-chapter-04.html|D:\Clever  Baaron\story-forge\book1-revised\04 Chapter 4 - Dragon Shadow.docx
+D:\Clever  Baaron\story-forge\scripts\build\15-chapter-14.html|D:\Clever  Baaron\story-forge\book1-revised\15 Chapter 14 - The Alliance of Monsters.docx
+D:\Clever  Baaron\story-forge\scripts\build\18-chapter-17.html|D:\Clever  Baaron\story-forge\book1-revised\18 Chapter 17 - The Hollow and the Oath.docx
+D:\Clever  Baaron\story-forge\scripts\build\20-about-the-author.html|D:\Clever  Baaron\story-forge\book1-revised\20 About the Author.docx
+D:\Clever  Baaron\story-forge\scripts\build\book1-revised-full.html|D:\Clever  Baaron\story-forge\book1-revised\The Clever Baron - revised draft.docx

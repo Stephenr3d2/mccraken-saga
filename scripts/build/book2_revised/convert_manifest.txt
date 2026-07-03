@@ -1,0 +1,21 @@
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\00-front-matter.html|D:\Clever  Baaron\story-forge\book2-revised\00 Book Two - The Shadow of the Floating Isles.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\01-chapter-01.html|D:\Clever  Baaron\story-forge\book2-revised\01 Chapter 1 - Salt's End.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\02-chapter-02.html|D:\Clever  Baaron\story-forge\book2-revised\02 Chapter 2 - The Baronnet of Salt and Steel.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\03-chapter-03.html|D:\Clever  Baaron\story-forge\book2-revised\03 Chapter 3 - The Iron Keel.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\04-chapter-04.html|D:\Clever  Baaron\story-forge\book2-revised\04 Chapter 4 - The Salt Court.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\05-chapter-05.html|D:\Clever  Baaron\story-forge\book2-revised\05 Chapter 5 - The Lighthouse Code.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\06-chapter-06.html|D:\Clever  Baaron\story-forge\book2-revised\06 Chapter 6 - The Twin Tides Festival.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\07-chapter-07.html|D:\Clever  Baaron\story-forge\book2-revised\07 Chapter 7 - The Drowned Choir.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\08-chapter-08.html|D:\Clever  Baaron\story-forge\book2-revised\08 Chapter 8 - The Gilded Galleon.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\09-chapter-09.html|D:\Clever  Baaron\story-forge\book2-revised\09 Chapter 9 - The Council of Currents.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\10-chapter-10.html|D:\Clever  Baaron\story-forge\book2-revised\10 Chapter 10 - The Hollow Crown.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\11-chapter-11.html|D:\Clever  Baaron\story-forge\book2-revised\11 Chapter 11 - The Weight of Salt.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\12-chapter-12.html|D:\Clever  Baaron\story-forge\book2-revised\12 Chapter 12 - The Stormcaller's Daughter.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\13-chapter-13.html|D:\Clever  Baaron\story-forge\book2-revised\13 Chapter 13 - The Iron Reef.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\14-chapter-14.html|D:\Clever  Baaron\story-forge\book2-revised\14 Chapter 14 - The Trial of Salt.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\15-chapter-15.html|D:\Clever  Baaron\story-forge\book2-revised\15 Chapter 15 - The Sword from the Capital.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\16-chapter-16.html|D:\Clever  Baaron\story-forge\book2-revised\16 Chapter 16 - The Sunken Archive.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\17-chapter-17.html|D:\Clever  Baaron\story-forge\book2-revised\17 Chapter 17 - The Cracked Crown.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\18-chapter-18.html|D:\Clever  Baaron\story-forge\book2-revised\18 Chapter 18 - The Baronnet's Bargain.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\19-chapter-19.html|D:\Clever  Baaron\story-forge\book2-revised\19 Chapter 19 - The Tideborn Rises.docx
+D:\Clever  Baaron\story-forge\scripts\build\book2_revised\_full.html|D:\Clever  Baaron\story-forge\book2-revised\The Shadow Of The Floating Isles - draft.docx
